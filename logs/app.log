@@ -79,3 +79,67 @@
 2026-05-17 00:18:10 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
 2026-05-17 00:18:10 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба оновити порожній прилад.
 2026-05-17 00:18:10 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 0 Вт.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=1 видалено.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'Fridge' збережено у базі даних.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'Fridge' оновлено.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=2 видалено.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestLamp' збережено у базі даних.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=3 видалено.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestWM' збережено у базі даних.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=4 видалено.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestFridge' збережено у базі даних.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=5 видалено.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestKettle' збережено у базі даних.
+2026-05-17 20:19:32 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'UpdatedKettle' оновлено.
+2026-05-17 20:19:35 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 2150 Вт.
+2026-05-17 20:19:35 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба видалити прилад з порожнім id.
+2026-05-17 20:19:35 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
+2026-05-17 20:19:35 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба додати порожній прилад.
+2026-05-17 20:19:35 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Знайдено 2 приладів у діапазоні [0 - 10000] Вт.
+2026-05-17 20:19:35 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 150 Вт.
+2026-05-17 20:19:36 [main] INFO  com.appliances.service.ApplianceServiceImpl - Оновлено прилад: Samsung
+2026-05-17 20:19:36 [main] INFO  com.appliances.service.ApplianceServiceImpl - Видалено прилад з id=1
+2026-05-17 20:19:36 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба оновити порожній прилад.
+2026-05-17 20:19:36 [main] WARN  com.appliances.service.ApplianceServiceImpl - Прилад з id=99 не знайдено.
+2026-05-17 20:19:36 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Знайдено 1 приладів у діапазоні [100 - 500] Вт.
+2026-05-17 20:19:36 [main] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'Samsung' на: Увімкнено
+2026-05-17 20:19:36 [main] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'Samsung' на: Вимкнено
+2026-05-17 20:19:36 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Знайдено 0 приладів у діапазоні [500 - 1000] Вт.
+2026-05-17 20:19:36 [main] INFO  com.appliances.service.ApplianceServiceImpl - Додано прилад: Samsung
+2026-05-17 20:19:36 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
+2026-05-17 20:19:36 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба оновити порожній прилад.
+2026-05-17 20:19:36 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 0 Вт.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=6 видалено.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'Fridge' збережено у базі даних.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'Fridge' оновлено.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=7 видалено.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestLamp' збережено у базі даних.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=8 видалено.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestWM' збережено у базі даних.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=9 видалено.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestFridge' збережено у базі даних.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=10 видалено.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestKettle' збережено у базі даних.
+2026-05-17 20:21:30 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'UpdatedKettle' оновлено.
+2026-05-17 20:21:33 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 2150 Вт.
+2026-05-17 20:21:34 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба видалити прилад з порожнім id.
+2026-05-17 20:21:34 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
+2026-05-17 20:21:34 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба додати порожній прилад.
+2026-05-17 20:21:34 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Знайдено 2 приладів у діапазоні [0 - 10000] Вт.
+2026-05-17 20:21:34 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 150 Вт.
+2026-05-17 20:21:34 [main] INFO  com.appliances.service.ApplianceServiceImpl - Оновлено прилад: Samsung
+2026-05-17 20:21:34 [main] INFO  com.appliances.service.ApplianceServiceImpl - Видалено прилад з id=1
+2026-05-17 20:21:34 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба оновити порожній прилад.
+2026-05-17 20:21:34 [main] WARN  com.appliances.service.ApplianceServiceImpl - Прилад з id=99 не знайдено.
+2026-05-17 20:21:34 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Знайдено 1 приладів у діапазоні [100 - 500] Вт.
+2026-05-17 20:21:34 [main] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'Samsung' на: Увімкнено
+2026-05-17 20:21:34 [main] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'Samsung' на: Вимкнено
+2026-05-17 20:21:34 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Знайдено 0 приладів у діапазоні [500 - 1000] Вт.
+2026-05-17 20:21:34 [main] INFO  com.appliances.service.ApplianceServiceImpl - Додано прилад: Samsung
+2026-05-17 20:21:34 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
+2026-05-17 20:21:34 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба оновити порожній прилад.
+2026-05-17 20:21:34 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 0 Вт.
