@@ -14,6 +14,8 @@ public class Main {
 
     public static void main(String[] args) {
         logger.info("Програма запускається...");
+
         Application.launch(MainApp.class, args);
     }
+
 }

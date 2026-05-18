@@ -44,7 +44,7 @@ public class ApplianceTableView {
         TableColumn<Appliance, String> colState = new TableColumn<>("Стан");
         colState.setMinWidth(120);
         colState.setCellValueFactory(data ->
-                new SimpleStringProperty(data.getValue().isOn() ? "> Увімкнено" : "> Вимкнено"));
+                new SimpleStringProperty(data.getValue().isOn() ? "Увімкнено" : "Вимкнено"));
 
         tableView.getColumns().addAll(colName, colType, colPower, colState);
 

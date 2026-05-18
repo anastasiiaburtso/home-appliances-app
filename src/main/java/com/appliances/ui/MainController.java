@@ -31,6 +31,7 @@ public class MainController {
     public void show() {
         // Верхня панель з кнопками
         Button btnAdd    = new Button("Додати прилад");
+        Button btnEdit   = new Button("Редагувати");
         Button btnDelete = new Button("Видалити");
         Button btnToggle = new Button("Увімк./Вимк.");
         Button btnSort   = new Button("Сортувати за потужністю");
@@ -38,7 +39,7 @@ public class MainController {
         Button btnPower  = new Button("Підрахувати потужність");
 
         ToolBar toolBar = new ToolBar(
-                btnAdd, btnDelete, btnToggle,
+                btnAdd, btnEdit, btnDelete, btnToggle,
                 new Separator(),
                 btnSort, btnSearch,
                 new Separator(),
@@ -65,6 +66,17 @@ public class MainController {
             new AddApplianceDialog(service, tableView).show();
             statusLabel.setText("Прилад додано.");
             logger.info("Користувач додав прилад.");
+        });
+
+        btnEdit.setOnAction(e -> {
+            var selected = tableView.getSelectionModel().getSelectedItem();
+            if (selected == null) {
+                showAlert("Виберіть прилад для редагування!");
+                return;
+            }
+            new EditApplianceDialog(service, tableView, selected).show();
+            statusLabel.setText("Прилад відредаговано.");
+            logger.info("Відредаговано прилад: {}", selected.getName());
         });
 
         btnDelete.setOnAction(e -> {

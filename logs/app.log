@@ -143,3 +143,166 @@
 2026-05-17 20:21:34 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
 2026-05-17 20:21:34 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба оновити порожній прилад.
 2026-05-17 20:21:34 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 0 Вт.
+2026-05-17 21:38:07 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-17 21:38:08 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-17 21:38:08 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-17 21:38:08 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-17 21:38:41 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-17 21:38:41 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-17 21:41:51 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-17 21:41:52 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-17 21:41:53 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-17 21:41:53 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-17 21:42:14 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-17 21:42:14 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-17 21:42:14 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-17 21:43:53 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-17 21:43:53 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-17 21:43:54 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-17 21:43:55 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-17 21:43:55 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-17 21:44:28 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-17 21:44:28 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-17 21:47:15 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-17 21:47:15 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-17 21:47:16 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-17 21:47:17 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-17 21:47:17 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-17 21:47:21 [JavaFX Application Thread] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
+2026-05-17 21:47:31 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 0 Вт.
+2026-05-17 21:47:33 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-17 21:47:33 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 14:47:01 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 14:47:01 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-18 14:47:02 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 14:47:03 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 14:47:03 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 14:47:19 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=11 видалено.
+2026-05-18 14:47:19 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Видалено прилад з id=11
+2026-05-18 14:47:19 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Видалено прилад: UpdatedKettle
+2026-05-18 14:47:23 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 14:47:23 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 14:51:44 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 14:51:44 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-18 14:51:45 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 14:51:46 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 14:51:46 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 14:51:49 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 14:51:49 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 14:54:07 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 14:54:07 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-18 14:54:08 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 14:54:09 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 14:54:09 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 14:54:19 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 14:54:19 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 14:58:43 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 14:58:43 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-18 14:58:54 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 14:58:55 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 14:58:55 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 14:59:00 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 14:59:00 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 14:59:47 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 14:59:47 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-18 14:59:58 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 14:59:59 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 14:59:59 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 15:00:29 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'енергозбережна' збережено у базі даних.
+2026-05-18 15:00:29 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Додано прилад: енергозбережна
+2026-05-18 15:00:29 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Користувач додав прилад.
+2026-05-18 15:00:33 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'енергозбережна' оновлено.
+2026-05-18 15:00:33 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'енергозбережна' на: Увімкнено
+2026-05-18 15:00:38 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 15 Вт.
+2026-05-18 15:00:41 [JavaFX Application Thread] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
+2026-05-18 15:00:52 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 15:00:52 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 15:06:07 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 15:06:07 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-18 15:06:08 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 15:06:09 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 15:06:09 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 15:06:18 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'енергозбережна' оновлено.
+2026-05-18 15:06:18 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'енергозбережна' на: Вимкнено
+2026-05-18 15:06:22 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 15:06:22 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 15:08:16 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 15:08:16 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-18 15:08:17 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 15:08:18 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 15:08:18 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 15:08:24 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'енергозбережна' оновлено.
+2026-05-18 15:08:24 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'енергозбережна' на: Увімкнено
+2026-05-18 15:08:26 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 15:08:26 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 15:10:34 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 15:10:34 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-18 15:10:45 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 15:10:45 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 15:10:45 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 15:10:51 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'енергозбережна' оновлено.
+2026-05-18 15:10:51 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'енергозбережна' на: Вимкнено
+2026-05-18 15:11:01 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'енергозбережна' оновлено.
+2026-05-18 15:11:01 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'енергозбережна' на: Увімкнено
+2026-05-18 15:11:03 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 15:11:03 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 15:17:30 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 15:17:30 [main] ERROR com.appliances.Main - Тестова критична помилка для перевірки email!
+2026-05-18 15:17:33 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 15:17:33 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 15:17:33 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 15:17:46 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 15:17:46 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=12 видалено.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'Fridge' збережено у базі даних.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'Fridge' оновлено.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=13 видалено.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestLamp' збережено у базі даних.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=14 видалено.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestWM' збережено у базі даних.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=15 видалено.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestFridge' збережено у базі даних.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад з id=16 видалено.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'TestKettle' збережено у базі даних.
+2026-05-18 15:45:49 [main] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'UpdatedKettle' оновлено.
+2026-05-18 15:45:52 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 2150 Вт.
+2026-05-18 15:45:52 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба видалити прилад з порожнім id.
+2026-05-18 15:45:52 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
+2026-05-18 15:45:52 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба додати порожній прилад.
+2026-05-18 15:45:52 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Знайдено 2 приладів у діапазоні [0 - 10000] Вт.
+2026-05-18 15:45:52 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 150 Вт.
+2026-05-18 15:45:52 [main] INFO  com.appliances.service.ApplianceServiceImpl - Оновлено прилад: Samsung
+2026-05-18 15:45:52 [main] INFO  com.appliances.service.ApplianceServiceImpl - Видалено прилад з id=1
+2026-05-18 15:45:52 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба оновити порожній прилад.
+2026-05-18 15:45:52 [main] WARN  com.appliances.service.ApplianceServiceImpl - Прилад з id=99 не знайдено.
+2026-05-18 15:45:52 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Знайдено 1 приладів у діапазоні [100 - 500] Вт.
+2026-05-18 15:45:52 [main] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'Samsung' на: Увімкнено
+2026-05-18 15:45:52 [main] INFO  com.appliances.service.ApplianceServiceImpl - Змінено стан приладу 'Samsung' на: Вимкнено
+2026-05-18 15:45:52 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Знайдено 0 приладів у діапазоні [500 - 1000] Вт.
+2026-05-18 15:45:52 [main] INFO  com.appliances.service.ApplianceServiceImpl - Додано прилад: Samsung
+2026-05-18 15:45:52 [main] DEBUG com.appliances.service.ApplianceServiceImpl - Список відсортовано за потужністю.
+2026-05-18 15:45:52 [main] WARN  com.appliances.service.ApplianceServiceImpl - Спроба оновити порожній прилад.
+2026-05-18 15:45:52 [main] INFO  com.appliances.service.ApplianceServiceImpl - Загальна потужність увімкнених приладів: 0 Вт.
+2026-05-18 15:46:44 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 15:46:44 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 15:46:45 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 15:46:45 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 15:47:47 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'СуперЧайник' оновлено.
+2026-05-18 15:47:47 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Оновлено прилад: СуперЧайник
+2026-05-18 15:47:47 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Відредаговано прилад: СуперЧайник
+2026-05-18 15:48:57 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'Asha' збережено у базі даних.
+2026-05-18 15:48:57 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Додано прилад: Asha
+2026-05-18 15:48:57 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Користувач додав прилад.
+2026-05-18 15:49:52 [JavaFX Application Thread] INFO  com.appliances.dao.ApplianceDaoImpl - Прилад 'BetaOw' збережено у базі даних.
+2026-05-18 15:49:52 [JavaFX Application Thread] INFO  com.appliances.service.ApplianceServiceImpl - Додано прилад: BetaOw
+2026-05-18 15:49:52 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Користувач додав прилад.
+2026-05-18 15:49:59 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 15:49:59 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.
+2026-05-18 15:50:19 [main] INFO  com.appliances.Main - Програма запускається...
+2026-05-18 15:50:20 [JavaFX Application Thread] INFO  com.appliances.ui.MainApp - Графічний інтерфейс запускається...
+2026-05-18 15:50:21 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних SQLite встановлено.
+2026-05-18 15:50:21 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Таблиця 'appliances' готова до роботи.
+2026-05-18 15:50:33 [JavaFX Application Thread] INFO  com.appliances.dao.DatabaseManager - Підключення до бази даних закрито.
+2026-05-18 15:50:33 [JavaFX Application Thread] INFO  com.appliances.ui.MainController - Програма завершила роботу.

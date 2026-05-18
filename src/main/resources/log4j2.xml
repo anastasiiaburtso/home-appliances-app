@@ -15,12 +15,13 @@
         <!-- Відправка критичних помилок на e-mail -->
         <SMTP name="MailAppender"
               subject="КРИТИЧНА ПОМИЛКА: Програма електроприладів"
-              to="your_email@gmail.com"
-              from="your_bot@gmail.com"
+              to="appliances.bot.notify@gmail.com"
+              from="appliances.bot.notify@gmail.com"
               smtpHost="smtp.gmail.com"
-              smtpPort="587"
-              smtpUsername="your_email@gmail.com"
-              smtpPassword="your_app_password"
+              smtpPort="465"
+              smtpProtocol="smtps"
+              smtpUsername="appliances.bot.notify@gmail.com"
+              smtpPassword="dzxxtavywrnzbucu"
               smtpDebug="false"
               bufferSize="1">
             <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n"/>
