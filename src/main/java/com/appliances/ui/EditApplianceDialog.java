@@ -47,6 +47,7 @@ public class EditApplianceDialog {
 
         Button btnSave   = new Button("Зберегти");
         Button btnCancel = new Button("Скасувати");
+        btnCancel.getStyleClass().add("button-cancel");
 
         btnSave.setOnAction(e -> {
             try {
@@ -93,7 +94,9 @@ public class EditApplianceDialog {
         HBox buttons = new HBox(10, btnSave, btnCancel);
         grid.add(buttons,                   0, 5, 2, 1);
 
-        dialog.setScene(new Scene(grid, 380, 260));
+        Scene scene = new Scene(grid, 380, 260);
+        scene.getStylesheets().add(getClass().getResource("/styles.css").toExternalForm());
+        dialog.setScene(scene);
         dialog.showAndWait();
     }
 

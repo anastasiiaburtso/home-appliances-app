@@ -42,6 +42,7 @@ public class SearchDialog {
         Button btnSearch = new Button("Знайти");
         Button btnReset  = new Button("Показати всі");
         Button btnClose  = new Button("Закрити");
+        btnClose.getStyleClass().add("button-cancel");
 
         btnSearch.setOnAction(e -> {
             try {
@@ -76,7 +77,7 @@ public class SearchDialog {
 
         btnClose.setOnAction(e -> dialog.close());
 
-        // --- Layout ---
+        // Layout
         GridPane grid = new GridPane();
         grid.setHgap(10);
         grid.setVgap(10);
@@ -91,7 +92,9 @@ public class SearchDialog {
         HBox buttons = new HBox(10, btnSearch, btnReset, btnClose);
         grid.add(buttons,                                   0, 3, 2, 1);
 
-        dialog.setScene(new Scene(grid, 400, 200));
+        Scene scene = new Scene(grid, 400, 200);
+        scene.getStylesheets().add(getClass().getResource("/styles.css").toExternalForm());
+        dialog.setScene(scene);
         dialog.showAndWait();
     }
 }

@@ -111,11 +111,17 @@
                 <version>3.2.5</version>
             </plugin>
 
-            <!-- JaCoCo (для підрахунку coverage тестів) -->
+            <!-- JaCoCo (coverage) — UI і Main виключені, бо не мають unit-тестів -->
             <plugin>
                 <groupId>org.jacoco</groupId>
                 <artifactId>jacoco-maven-plugin</artifactId>
                 <version>0.8.11</version>
+                <configuration>
+                    <excludes>
+                        <exclude>com/appliances/ui/**</exclude>
+                        <exclude>com/appliances/Main.class</exclude>
+                    </excludes>
+                </configuration>
                 <executions>
                     <execution>
                         <goals>

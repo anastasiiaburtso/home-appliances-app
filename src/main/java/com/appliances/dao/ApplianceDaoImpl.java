@@ -79,6 +79,7 @@ public class ApplianceDaoImpl implements ApplianceDao{
             while (rs.next()) {
                 list.add(mapRowToAppliance(rs));
             }
+            logger.debug("Завантажено {} приладів з бази даних.", list.size());
         } catch (SQLException e) {
             logger.error("Помилка завантаження списку приладів!", e);
         }

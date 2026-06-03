@@ -15,9 +15,10 @@ import java.sql.Statement;
 public class DatabaseManager {
 
     private static final Logger logger = LogManager.getLogger(DatabaseManager.class);
-    private static final String DB_URL = "jdbc:sqlite:appliances.db";
+    private static final String DB_URL =
+            System.getProperty("db.url", "jdbc:sqlite:appliances.db");
 
-    private static DatabaseManager instance;
+    private static volatile DatabaseManager instance;
     private Connection connection;
 
     private DatabaseManager() {
@@ -25,12 +26,26 @@ public class DatabaseManager {
         createTable();
     }
 
-    // Singleton — один екземпляр на всю програму
+    // Повертає єдиний екземпляр DatabaseManager
     public static DatabaseManager getInstance() {
         if (instance == null) {
-            instance = new DatabaseManager();
+            synchronized (DatabaseManager.class) {
+                if (instance == null) {
+                    instance = new DatabaseManager();
+                }
+            }
         }
         return instance;
+    }
+
+    // Скидає singleton — використовується лише в тестах.
+    static void resetForTesting() {
+        synchronized (DatabaseManager.class) {
+            if (instance != null) {
+                instance.closeConnection();
+                instance = null;
+            }
+        }
     }
 
     private void connect() {
@@ -48,11 +63,11 @@ public class DatabaseManager {
     private void createTable() {
         String sql = """
                 CREATE TABLE IF NOT EXISTS appliances (
-                    id        INTEGER PRIMARY KEY AUTOINCREMENT,
-                    name      TEXT    NOT NULL,
-                    power     INTEGER NOT NULL,
-                    type      TEXT    NOT NULL,
-                    is_on     INTEGER NOT NULL DEFAULT 0,
+                    id          INTEGER PRIMARY KEY AUTOINCREMENT,
+                    name        TEXT    NOT NULL,
+                    power       INTEGER NOT NULL,
+                    type        TEXT    NOT NULL,
+                    is_on       INTEGER NOT NULL DEFAULT 0,
                     extra_param TEXT
                 );
                 """;

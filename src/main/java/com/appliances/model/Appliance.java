@@ -1,16 +1,17 @@
 package com.appliances.model;
 
+import java.util.Objects;
 /**
  * Aбстрактний базовий клас для всіх домашніх електроприладів.
  * Визначає загальні характеристики: назву, потужність та стан увімкнення.
  */
-public class Appliance {
+public abstract class Appliance {
 
     private Long id;
     private String name;
     private int power;
     private boolean isOn;
-    private String type;
+    private final String type;    // тип фіксується при створенні — незмінний
 
     public Appliance(String name, int power, String type) {
         this.name = name;
@@ -19,7 +20,13 @@ public class Appliance {
         this.isOn = false;
     }
 
-    // бізнез-методи
+    /**
+     * Повертає текстовий опис специфічних характеристик приладу.
+     * Кожен підклас реалізує цей метод по-своєму — поліморфізм.
+     */
+    public abstract String getDescription();
+
+    // бізнеc-методи
 
     public void turnOn(){
         this.isOn = true;
@@ -67,9 +74,18 @@ public class Appliance {
         return type;
     }
 
-    public void setType(String type) {
-        this.type = type;
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (!(o instanceof Appliance other)) return false;
+        return Objects.equals(id, other.id);
     }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(id);
+    }
+
 
     @Override
     public String toString() {
@@ -77,4 +93,3 @@ public class Appliance {
                 type, name, power, isOn ? "Увімкнено" : "Вимкнено");
     }
 }
-

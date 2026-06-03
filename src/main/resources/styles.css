@@ -1,0 +1,155 @@
+/* Основний фон програми та модальних вікон */
+.root {
+    -fx-background-color: #141414;
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    -fx-font-size: 14px;
+}
+
+/* Колір звичайного тексту (Labels) */
+.label {
+    -fx-text-fill: #A6A6A6;
+}
+
+/* Стиль для верхньої панелі інструментів (ToolBar) */
+.tool-bar {
+    -fx-background-color: #141414;
+    -fx-border-color: #252525;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10px;
+}
+
+/* Сучасні матові кнопки */
+.button {
+    -fx-background-color: #3A3A3A;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 15px;
+    -fx-cursor: hand;
+}
+
+/* Ефекти кнопок при наведенні та натисканні */
+.button:hover {
+    -fx-background-color: #4A4A4A;
+}
+.button:pressed {
+    -fx-background-color: #2A2A2A;
+}
+
+/* Червона кнопка (Закрити/Скасувати) */
+.button-cancel {
+    -fx-background-color: #8B2525;
+    -fx-text-fill: #FFFFFF;
+}
+.button-cancel:hover {
+    -fx-background-color: #A02C2C;
+}
+
+/* ====== СТИЛІ ТАБЛИЦІ ====== */
+.table-view {
+    -fx-background-color: #141414;
+    -fx-border-color: #3A3A3A;
+    -fx-border-radius: 5px;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ЗАГОЛОВКИ ТАБЛИЦІ (ВИПРАВЛЕНО: лінії та синій колір) */
+.table-view .column-header-background {
+    -fx-background-color: #252525;
+}
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #252525;
+    -fx-background-insets: 0; /* Прибирає вбудовані тіні та рамки Modena */
+    -fx-border-color: transparent; /* Прибирає вертикальні лінії */
+    -fx-padding: 10px;
+}
+/* Колір при наведенні та кліку на колонку (замість синього) */
+.table-view .column-header:hover,
+.table-view .column-header:pressed {
+    -fx-background-color: #3A3A3A;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+
+/* Рядки та клітинки таблиці (ЗЕБРА) */
+.table-row-cell {
+    -fx-cell-size: 40px;
+}
+.table-row-cell:empty {
+    -fx-background-color: #141414;
+}
+.table-row-cell:odd {
+    -fx-background-color: #1A1A1A;
+}
+.table-row-cell:even {
+    -fx-background-color: #141414;
+}
+.table-cell {
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: transparent;
+}
+
+/* Виділений рядок */
+.table-row-cell:selected {
+    -fx-background-color: #3D3636;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: transparent;
+}
+
+/* ====== СТИЛІ ПОЛІВ ВВОДУ ТА COMBOBOX ====== */
+.text-field, .combo-box {
+    -fx-background-color: #252525;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 4px;
+    -fx-border-color: #3A3A3A;
+    -fx-border-radius: 4px;
+    -fx-padding: 6px;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #A6A6A6;
+    -fx-border-width: 1px;
+}
+
+/* COMBOBOX СТРІЛОЧКА */
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0 10 0 10;
+}
+.combo-box .arrow {
+    -fx-background-color: #A6A6A6; /* Зробили стрілочку акуратною сірою */
+}
+
+/* Робимо текст обраного елемента у ComboBox білим */
+.combo-box .list-cell {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Випадаюче вікно ComboBox */
+.combo-box-popup .list-view {
+    -fx-background-color: #252525;
+    -fx-border-color: #3A3A3A;
+}
+.combo-box-popup .list-cell {
+    -fx-background-color: #252525;
+    -fx-text-fill: #A6A6A6;
+}
+.combo-box-popup .list-cell:filled:hover,
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #141414;
+}
+
+/* ====== СТИЛЬ ВІКОН ALERT ====== */
+.dialog-pane {
+    -fx-background-color: #252525;
+}
+.dialog-pane .content.label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+}

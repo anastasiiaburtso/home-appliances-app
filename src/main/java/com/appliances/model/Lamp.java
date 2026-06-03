@@ -5,11 +5,20 @@ package com.appliances.model;
  */
 public class Lamp extends Appliance {
 
+    private static final int MIN_BRIGHTNESS = 1;
+    private static final int MAX_BRIGHTNESS = 100;
+
     private int brightness; // яскравість у %
 
     public Lamp(String name, int power, int brightness) {
         super(name, power, "Лампа");
-        this.brightness = (brightness > 0 && brightness <= 100) ? brightness : 100;
+        this.brightness = (brightness >= MIN_BRIGHTNESS && brightness <= MAX_BRIGHTNESS)
+                ? brightness : MAX_BRIGHTNESS;
+    }
+
+    @Override
+    public String getDescription() {
+        return String.format("Лампа, яскравість: %d%%", brightness);
     }
 
     public int getBrightness() {

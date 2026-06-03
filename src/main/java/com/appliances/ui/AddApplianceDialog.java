@@ -30,7 +30,7 @@ public class AddApplianceDialog {
         dialog.setTitle("Додати прилад");
         dialog.initModality(Modality.APPLICATION_MODAL);
 
-        // --- Поля вводу ---
+        // Поля вводу
         TextField tfName  = new TextField();
         tfName.setPromptText("Назва приладу");
 
@@ -71,6 +71,7 @@ public class AddApplianceDialog {
 
         Button btnSave   = new Button("Зберегти");
         Button btnCancel = new Button("Скасувати");
+        btnCancel.getStyleClass().add("button-cancel");
 
         Label lblError = new Label();
         lblError.setStyle("-fx-text-fill: red;");
@@ -130,7 +131,9 @@ public class AddApplianceDialog {
         HBox buttons = new HBox(10, btnSave, btnCancel);
         grid.add(buttons,                 0, 5, 2, 1);
 
-        dialog.setScene(new Scene(grid, 380, 280));
+        Scene scene = new Scene(grid, 380, 280);
+        scene.getStylesheets().add(getClass().getResource("/styles.css").toExternalForm());
+        dialog.setScene(scene);
         dialog.showAndWait();
     }
 }

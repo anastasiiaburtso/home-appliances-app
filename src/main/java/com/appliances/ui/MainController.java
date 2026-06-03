@@ -63,9 +63,13 @@ public class MainController {
 
         // Обробники кнопок
         btnAdd.setOnAction(e -> {
+            int sizeBefore = tableView.getItems().size();
             new AddApplianceDialog(service, tableView).show();
-            statusLabel.setText("Прилад додано.");
-            logger.info("Користувач додав прилад.");
+            // Статус оновлюється лише якщо прилад дійсно було додано
+            if (tableView.getItems().size() > sizeBefore) {
+                statusLabel.setText("Прилад додано.");
+                logger.info("Користувач додав прилад.");
+            }
         });
 
         btnEdit.setOnAction(e -> {
@@ -120,6 +124,8 @@ public class MainController {
 
         // Показ вікна
         Scene scene = new Scene(root, 900, 600);
+        String css = getClass().getResource("/styles.css").toExternalForm();
+        scene.getStylesheets().add(css);
         stage.setScene(scene);
         stage.setOnCloseRequest(e -> {
             DatabaseManager.getInstance().closeConnection();
@@ -133,6 +139,12 @@ public class MainController {
         alert.setTitle("Інформація");
         alert.setHeaderText(null);
         alert.setContentText(message);
+
+        // Підключаємо наш темний стиль до віконця повідомлення
+        alert.getDialogPane().getStylesheets().add(
+                getClass().getResource("/styles.css").toExternalForm()
+        );
+
         alert.showAndWait();
     }
 }
