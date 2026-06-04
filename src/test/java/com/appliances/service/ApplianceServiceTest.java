@@ -33,7 +33,6 @@ class ApplianceServiceTest {
     }
 
     // addAppliance
-
     @Test
     void testAddAppliance_success() {
         Appliance appliance = new Fridge("Samsung", 150, -5);
@@ -48,7 +47,6 @@ class ApplianceServiceTest {
     }
 
     // removeAppliance
-
     @Test
     void testRemoveAppliance_success() {
         service.removeAppliance(1L);
@@ -121,7 +119,6 @@ class ApplianceServiceTest {
     }
 
     // getAllAppliances
-
     @Test
     void testGetAllAppliances() {
         List<Appliance> list = Arrays.asList(
@@ -144,7 +141,6 @@ class ApplianceServiceTest {
     }
 
     // sortByPower
-
     @Test
     void testSortByPower() {
         List<Appliance> list = Arrays.asList(
@@ -169,7 +165,6 @@ class ApplianceServiceTest {
     }
 
     // findByPowerRange
-
     @Test
     void testFindByPowerRange_findsCorrect() {
         List<Appliance> list = Arrays.asList(
@@ -212,7 +207,6 @@ class ApplianceServiceTest {
     }
 
     // calculateTotalPower
-
     @Test
     void testCalculateTotalPower_onlyOnDevices() {
         Fridge fridge = new Fridge("Fridge", 150, -5);

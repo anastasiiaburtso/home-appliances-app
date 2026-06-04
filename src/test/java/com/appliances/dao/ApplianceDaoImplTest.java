@@ -15,7 +15,7 @@ class ApplianceDaoImplTest {
 
     @BeforeAll
     static void configureTestDatabase() {
-        // Перемикаємо singleton на in-memory БД перед усіма тестами
+        // Перемикання singleton на in-memory БД перед усіма тестами
         System.setProperty("db.url", "jdbc:sqlite::memory:");
         DatabaseManager.resetForTesting();
     }
@@ -82,7 +82,7 @@ class ApplianceDaoImplTest {
 
     @Test
     void testDelete_nonExistentId() {
-        // Перевіряємо гілку, коли видаляємо прилад, якого немає в базі
+        // Перевірка гілки, при видалені приладу, якого немає в базі
         assertDoesNotThrow(() -> dao.delete(9999L));
     }
 
@@ -90,7 +90,7 @@ class ApplianceDaoImplTest {
     void testUpdate_nonExistentId() {
         Fridge ghostFridge = new Fridge("Ghost", 100, 5);
         ghostFridge.setId(9999L);
-        // Перевіряємо, що оновлення неіснуючого об'єкта не ламає програму
+        // Перевірка, що оновлення неіснуючого об'єкта не ламає програму
         assertDoesNotThrow(() -> dao.update(ghostFridge));
     }
 
@@ -122,7 +122,7 @@ class ApplianceDaoImplTest {
         List<Appliance> all = dao.findAll();
         assertEquals(4, all.size());
 
-        // Проходимо по всіх гілках відновлення об'єктів з БД і перевіряємо специфічні поля
+        // Проходження по всіх гілках відновлення об'єктів з БД і перевірка специфічних полів
         for (Appliance app : all) {
             if (app instanceof Fridge) {
                 assertEquals(-5, ((Fridge) app).getTemperature());
@@ -138,22 +138,17 @@ class ApplianceDaoImplTest {
 
     @Test
     void testFindAll_databaseError_coversCatchBlock() {
-        // Насильно видаляємо таблицю через пряме підключення, щоб зламати подальші запити
+        // Насильне видалення таблиці через пряме підключення, щоб зламати подальші запити
         try (java.sql.Connection conn = java.sql.DriverManager.getConnection("jdbc:sqlite::memory:");
              java.sql.Statement stmt = conn.createStatement()) {
             stmt.execute("DROP TABLE IF EXISTS appliances;");
         } catch (Exception e) {
-            // ігноруємо помилки підготовки тесту
+            // ігнорування помилки підготовки тесту
         }
 
-        // Тепер викликаємо метод DAO. Оскільки таблиці немає, він забіжить у блок catch (SQLException)
-        // Залежно від того, як написаний ваш DAO, він або поверне порожній список/null, або кине RuntimeException.
-        // Якщо ваш код повертає порожній список у разі помилки:
         List<Appliance> result = dao.findAll();
         assertTrue(result.isEmpty() || result == null);
 
-        // АБО якщо ваш код загортає помилку у RuntimeException, розкоментуйте рядок нижче:
-        // assertThrows(RuntimeException.class, () -> dao.findAll());
     }
 
     @Test
@@ -163,17 +158,17 @@ class ApplianceDaoImplTest {
         DatabaseManager instance2 = DatabaseManager.getInstance();
         assertSame(instance1, instance2);
 
-        // 2. Покриваємо closeConnection(), коли з'єднання закривається вперше і вдруге
+        // 2. Покривання closeConnection(), коли з'єднання закривається вперше і вдруге
         instance1.closeConnection();
         instance1.closeConnection();
 
-        // Фікс: скидаємо синглтон, щоб наступні тести могли автоматично відкрити нове підключення!
+        // Скидання синглтон, щоб наступні тести могли автоматично відкрити нове підключення
         DatabaseManager.resetForTesting();
     }
 
     @Test
     void testMapRowWithNullExtraParams() throws java.sql.SQLException {
-        // Напряму через SQL вставляємо прилади з extra_param = null
+        // Напряму через SQL вставляються прилади з extra_param = null
         try (java.sql.Statement stmt = DatabaseManager.getInstance().getConnection().createStatement()) {
             stmt.execute("INSERT INTO appliances (name, power, type, is_on, extra_param) VALUES ('N1', 100, 'Холодильник', 0, null)");
             stmt.execute("INSERT INTO appliances (name, power, type, is_on, extra_param) VALUES ('N2', 100, 'Лампа', 0, null)");
@@ -181,10 +176,9 @@ class ApplianceDaoImplTest {
             stmt.execute("INSERT INTO appliances (name, power, type, is_on, extra_param) VALUES ('N4', 100, 'Пральна машина', 0, null)");
         }
 
-        // Викликаємо findAll() через вашу змінну dao
         java.util.List<Appliance> list = dao.findAll();
 
-        // Перевіряємо, що об'єкти успішно створилися зі своїми дефолтними значеннями
+        // Перевірка, що об'єкти успішно створилися зі своїми дефолтними значеннями
         assertTrue(list.stream().anyMatch(a -> a instanceof Fridge && ((Fridge) a).getTemperature() == 4));
         assertTrue(list.stream().anyMatch(a -> a instanceof Lamp && ((Lamp) a).getBrightness() == 100));
     }

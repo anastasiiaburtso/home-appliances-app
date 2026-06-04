@@ -140,7 +140,6 @@ public class MainController {
         alert.setHeaderText(null);
         alert.setContentText(message);
 
-        // Підключаємо наш темний стиль до віконця повідомлення
         alert.getDialogPane().getStylesheets().add(
                 getClass().getResource("/styles.css").toExternalForm()
         );

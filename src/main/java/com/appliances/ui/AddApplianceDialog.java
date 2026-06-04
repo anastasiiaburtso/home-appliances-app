@@ -47,7 +47,7 @@ public class AddApplianceDialog {
 
         Label lblExtra = new Label("Додатковий параметр:");
 
-        // Змінюємо підказку залежно від типу
+        // Змінювання підказки залежно від типу
         cbType.setOnAction(e -> {
             switch (cbType.getValue()) {
                 case "Холодильник"    -> {

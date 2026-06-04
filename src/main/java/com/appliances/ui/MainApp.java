@@ -19,8 +19,6 @@ public class MainApp extends Application {
 
         primaryStage.setTitle("Управління домашніми електроприладами");
 
-        // Поки що просто показуємо порожнє вікно —
-        // далі додамо повноцінний інтерфейс
         MainController controller = new MainController(primaryStage);
         controller.show();
     }

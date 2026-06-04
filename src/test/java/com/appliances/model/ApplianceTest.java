@@ -9,7 +9,6 @@ import static org.junit.jupiter.api.Assertions.*;
 class ApplianceTest {
 
     // Fridge
-
     @Test
     void testFridgeCreation() {
         Fridge fridge = new Fridge("Samsung", 150, -5);
@@ -309,7 +308,7 @@ class ApplianceTest {
 
         // Гілка 4: Порівняння з іншим приладом, у якого ІНШИЙ ID -> має бути false
         Lamp lampWithDifferentId = new Lamp("Philips", 60, 80);
-        lampWithDifferentId.setId(2L); // Ставимо інший ID
+        lampWithDifferentId.setId(2L); // Ставиться інший ID
         assertFalse(fridge1.equals(lampWithDifferentId));
     }
 
@@ -330,8 +329,6 @@ class ApplianceTest {
 
     @Test
     void testSettersClampingBranches() {
-        // Якщо у ваших сеттерах (а не тільки в конструкторах) є логіка обмеження значень,
-        // її теж обов'язково треба прогнати через екстремальні значення.
         Fridge fridge = new Fridge("Samsung", 150, -5);
 
         fridge.setTemperature(-50); // Гілка "занизька температура"
